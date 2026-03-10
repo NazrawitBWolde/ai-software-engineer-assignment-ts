@@ -61,3 +61,13 @@ Create `EXPLANATION.md` (max 250 words) containing:
 ## Submission
 
 - Submit a public GitHub repository URL containing your solution to the Google form link provided.
+
+## Local Tests
+
+npm install
+npm test
+
+## Docker Tests
+
+docker build -t ai-assignment .
+docker run --rm ai-assignment
